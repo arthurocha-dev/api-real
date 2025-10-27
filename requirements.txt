@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymysql
+sqlalchemy
+alembic
+python-dotenv
+pydantic
+pydantic[email]
+advanced-alchemy
